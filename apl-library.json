@@ -1,20 +1,20 @@
 {
-  "name": "evidence_normalizer",
-  "package": "evidence-normalizer",
-  "version": "1.0.0",
-  "title": "مكتبة evidence_normalizer — مكتبة evidence للغة APL للغة APL",
-  "description": "مكتبة evidence للغة APL. كلمات عربية للغة APL تلف حزمة evidence.",
-  "entry": "evidence_normalizer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "evidence-normalizer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "evidence_normalizer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-evidence_normalizer"
+ "name": "evidence_normalizer",
+ "package": "evidence-normalizer",
+ "version": "1.0.0",
+ "title": "مكتبة evidence_normalizer للغة APL",
+ "description": "مكتبة evidence للغة APL. كلمات عربية للغة APL تلف حزمة evidence.",
+ "entry": "evidence_normalizer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "evidence-normalizer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "evidence_normalizer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-evidence_normalizer"
 }
